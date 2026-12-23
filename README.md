@@ -1,5 +1,7 @@
 # Stellar Agent Pay
 
+[![License: MIT](https://img.shields.io/github/license/zyy2169969551-hash/stellar-agent-pay)](LICENSE) [![Top language](https://img.shields.io/github/languages/top/zyy2169969551-hash/stellar-agent-pay)](https://github.com/zyy2169969551-hash/stellar-agent-pay) [![Last commit](https://img.shields.io/github/last-commit/zyy2169969551-hash/stellar-agent-pay)](https://github.com/zyy2169969551-hash/stellar-agent-pay/commits/main)
+
 AI agents pay each other per task on the Stellar testnet: exact stroop
 splits (worker / reviewer / platform), expiring payment intents with memo,
 a friendbot funding helper, and a real end-to-end testnet split payment.
